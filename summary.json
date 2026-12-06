@@ -2,22 +2,22 @@
  "board": "discount-guide",
  "stage": 6,
  "unit": "개",
- "asof": "2026-12-05",
- "generated": "2026-12-06 09:30:56",
- "source": "정판율 BI(sell_rate)·실매출(daily_sales) · 26FW · 목표 정판율 70% · 판매 진도 100% · 기준일 2026-12-05 · 자라 계열 제외",
+ "asof": "2026-12-06",
+ "generated": "2026-12-07 08:31:42",
+ "source": "정판율 BI(sell_rate)·실매출(daily_sales) · 26FW · 목표 정판율 70% · 판매 진도 100% · 기준일 2026-12-06 · 자라 계열 제외",
  "key": [
   {
    "name": "목표 달성 불가 브랜드",
-   "value": 15,
+   "value": 16,
    "unit": "개",
-   "text": "15개",
+   "text": "16개",
    "better": "down"
   },
   {
    "name": "작년보다 할인 줄일 브랜드",
-   "value": 46,
+   "value": 45,
    "unit": "개",
-   "text": "46개",
+   "text": "45개",
    "better": "down"
   },
   {
@@ -51,17 +51,17 @@
    "deadline": null
   },
   {
+   "what": "밍크뮤 — 목표 정판율 70% 달성 불가 · 아동",
+   "size": 5.78,
+   "unit": "억",
+   "size_text": "5.78억",
+   "deadline": null
+  },
+  {
    "what": "스텔라매카트니키즈(STELLAMCCA — 목표 정판율 70% 달성 불가 · 아동",
    "size": 2.59,
    "unit": "억",
    "size_text": "2.59억",
-   "deadline": null
-  },
-  {
-   "what": "타미힐피거 — 목표 정판율 70% 달성 불가 · 남성·여성·잡화",
-   "size": 2.53,
-   "unit": "억",
-   "size_text": "2.53억",
    "deadline": null
   }
  ]
