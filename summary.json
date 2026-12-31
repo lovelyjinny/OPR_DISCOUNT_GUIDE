@@ -2,9 +2,9 @@
  "board": "discount-guide",
  "stage": 6,
  "unit": "개",
- "asof": "2026-12-28",
- "generated": "2026-12-29 10:36:17",
- "source": "정판율 BI(sell_rate)·실매출(daily_sales) · 26FW · 목표 정판율 70% · 판매 진도 100% · 기준일 2026-12-28 · 자라 계열 제외",
+ "asof": "2026-12-30",
+ "generated": "2026-12-31 10:00:50",
+ "source": "정판율 BI(sell_rate)·실매출(daily_sales) · 26FW · 목표 정판율 70% · 판매 진도 100% · 기준일 2026-12-30 · 자라 계열 제외",
  "key": [
   {
    "name": "목표 달성 불가 브랜드",
@@ -15,16 +15,16 @@
   },
   {
    "name": "작년보다 할인 줄일 브랜드",
-   "value": 37,
+   "value": 38,
    "unit": "개",
-   "text": "37개",
+   "text": "38개",
    "better": "down"
   },
   {
    "name": "작년보다 여유 있는 브랜드",
-   "value": 9,
+   "value": 8,
    "unit": "개",
-   "text": "9개",
+   "text": "8개",
    "better": "up"
   }
  ],
