@@ -2,22 +2,22 @@
  "board": "discount-guide",
  "stage": 6,
  "unit": "개",
- "asof": "2026-12-30",
- "generated": "2026-12-31 10:00:50",
- "source": "정판율 BI(sell_rate)·실매출(daily_sales) · 26FW · 목표 정판율 70% · 판매 진도 100% · 기준일 2026-12-30 · 자라 계열 제외",
+ "asof": "2027-01-01",
+ "generated": "2027-01-02 11:33:30",
+ "source": "정판율 BI(sell_rate)·실매출(daily_sales) · 26FW · 목표 정판율 70% · 판매 진도 100% · 기준일 2027-01-01 · 자라 계열 제외",
  "key": [
   {
    "name": "목표 달성 불가 브랜드",
-   "value": 25,
+   "value": 26,
    "unit": "개",
-   "text": "25개",
+   "text": "26개",
    "better": "down"
   },
   {
    "name": "작년보다 할인 줄일 브랜드",
-   "value": 38,
+   "value": 37,
    "unit": "개",
-   "text": "38개",
+   "text": "37개",
    "better": "down"
   },
   {
@@ -51,17 +51,17 @@
    "deadline": null
   },
   {
+   "what": "몽벨 — 목표 정판율 70% 달성 불가 · 남성·여성",
+   "size": 11.29,
+   "unit": "억",
+   "size_text": "11.29억",
+   "deadline": null
+  },
+  {
    "what": "블루독베이비(BLUEDOGBABY) — 목표 정판율 70% 달성 불가 · 아동",
    "size": 10.36,
    "unit": "억",
    "size_text": "10.36억",
-   "deadline": null
-  },
-  {
-   "what": "래핑차일드 — 목표 정판율 70% 달성 불가 · 아동",
-   "size": 6.92,
-   "unit": "억",
-   "size_text": "6.92억",
    "deadline": null
   }
  ]
